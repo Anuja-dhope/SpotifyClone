@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" href="logo.png" />
+    <title>Spotify - Web Player: Music for Everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libertinus+Mono&display=swap"
+      rel="stylesheet"
+    />
+       <link rel="stylesheet" href="spotify.css" />
+  </head>
+  <body>
+    <div class="main">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <!-- nav -->
+        <div class="nav">
+          <div class="home">
+            <i class="fa-solid fa-house"></i>
+            <a href="#">Home</a>
+          </div>
+          <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <a href="search.html">Search</a>
+          </div>
+         
+        </div>
+        <!-- library -->
+        <div class="library">
+          <div class="uppper_box">
+            <img src="library_icon.png" alt="library_icon" />
+            <a href="library.html">Your Library</a>
+          </div>
+          <div class="plus">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <div class="arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </div>
+        <!-- boxes below library -->
+        <div class="box">
+          <div class="head">Create your first playlist</div>
+          <div>It,s easy we'll help you</div>
+          <div>
+            <button type="submit">Create Playlist</button>
+          </div>
+        </div>
+        <div class="box">
+          <div class="head">Let's find some podcasts to follow</div>
+          <div>We'll keep you updated on new episodes</div>
+          <div>
+            <button type="submit">Browse podcasts</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main box -->
+      <div class="main_menu">
+        <!-- Sticky nav -->
+         <nav class="sticky_nav">
+         <div>
+           <img src="backward_icon.png" alt="">
+        <img src="forward_icon.png" alt="">
+         </div>
+        
+         <div>
+          <button type="submit" class="badge1">Explore premium</button>
+        <button type="submit" class="badge2">
+          <i class="fa-solid fa-circle-down"></i>Install App</button>
+        <i class="fa-regular fa-user"></i>
+         </div> 
+           </nav> 
+           <!-- Posters  -->
+           <section class="rec_played">
+             <h1 class="head">Recently Played</h1>
+             <br>
+             <div class="card">
+              <img src="card1img.jpeg" alt="card">
+              <div>
+                <h3>Top 50-Global</h3>
+                <p>Your daily update of the most played track...</p>
+              </div>
+             </div>
+           </section>
+           <!-- All tracks -->
+           <section class="all_tracks">
+            <div class="heading">
+            <h1 class="head">Spotify original & exclusive podcasts</h1>
+            <a href="#">Show all</a>
+            </div>
+             <br>
+             <div class="all_posters">
+             <div class="card">
+              <img src="card2img.jpeg" alt="card">
+              <div>
+                <h3>Mahiye jinna sona</h3>
+                <p>Darshan Rawal</p>
+              </div>
+             </div>
+             <div class="card">
+              <img src="card3img.jpeg" alt="card">
+              <div>
+                <h3>Lofi-mix</h3>
+                <p>YT albums</p>
+              </div>
+             </div>
+             <div class="card">
+              <img src="card4img.jpeg" alt="card">
+              <div>
+                <h3>South Hits</h3>
+                <p>Thalapati Vijay</p>
+              </div>
+             </div>
+             <div class="card">
+              <img src="card5img.jpeg" alt="card">
+              <div>
+                <h3>Top Songs</h3>
+                <p>Weekly music club</p>
+              </div>
+             </div>
+             <div class="card">
+              <img src="card6img.jpeg" alt="card">
+              <div>
+                <h3>Indian Hits</h3>
+                <p>Weekly music charts</p>
+              </div>
+             </div>
+             <div class="card">
+              <img src="card7img.jpg" alt="card">
+              <div>
+                <h3>Tere Hawale</h3>
+                <p>T-series</p>
+              </div>
+             </div>
+             <div class="card">
+              <img src="card8img.jpg" alt="card">
+              <div>
+                <h3>Top 10:Heartbroken</h3>
+                <p>Arijit Singh</p>
+              </div>
+             </div>
+             <div class="card">
+              <img src="card9img.jpg" alt="card">
+              <div>
+                <h3>South-Africa Hits</h3>
+                <p>SA studios</p>
+              </div>
+             </div>
+             </div>
+           </section>
+           <!-- Footer -->
+            <footer>
+              <div>
+                <ul>
+                  <li style="font-weight: bold;">Company</li>
+                  <li>About</li>
+                  <li>Jobs</li>
+                  <li>For the Record</li>
+                </ul>
+              </div>
+              <div>
+                <ui>
+                  <li style="font-weight: bold;">Communities</li>
+                  <li>For Artists</li>
+                  <li>Developers</li>
+                  <li>Advertising</li>
+                  <li>Investors</li>
+                  <li>Vendors</li>
+                </ui>
+              </div>
+              <div>
+                <ul>
+                  <li style="font-weight: bold;">Useful Links</li>
+                  <li>Support</li>
+                  <li>Free mobile App</li>
+                  <li>popular by Country</li>
+                </ul>
+              </div>
+              <div>
+                <ul>
+                  <li style="font-weight: bold;">Spotify Plans</li>
+                  <li>Premium individual</li>
+                  <li>Premium duo</li>
+                  <li>Premium family</li>
+                  <li>Premium Student</li>
+                  <li>Spotify Free</li>
+                </ul>
+              </div>
+              <div>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+              </div>
+
+            </footer>
+            <div class="cp">
+              <i class="fa-regular fa-copyright"></i><p id="copyright">&nbsp;2025 Spotify AB</p>
+            </div>          
+      </div>
+<!-- Music PLayer bar -->
+      <div class="music_player">
+        <div class="box1">
+          <img src="Jungkook-Schedule.jpg" alt="jk_pic">
+          <div>
+            <h3>Seven</h3>
+            <p style="opacity: 0.6;">BTS-Jungkook</p>
+          </div>
+          <i class="fa-solid fa-xmark"></i>
+        </div>
+        <div class="box2">
+          <div class="icons">
+            <img src="player_icon1.png" alt="">
+          <img src="player_icon2.png" alt="">
+          <img src="player_icon3.png" alt="">
+          <img src="player_icon4.png" alt="">
+          <img src="player_icon5.png" alt="">
+          </div>
+          <div class="input">
+            <div>0.00</div>
+            <input type="range" min="0.00" max="5.28">
+            <div>3.20</div>
+          </div>
+          
+        </div>
+        <div class="box3">
+          <i class="fa-solid fa-expand"></i>
+          <i class="fa-solid fa-volume-high"></i>
+          <input type="range" min="0.00" max="5.28">
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  </body>
+</html>
